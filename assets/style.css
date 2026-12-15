@@ -1,0 +1,36 @@
+:root{--navy:#1F3A5F;--ink:#1b1f24;--muted:#5b6672;--bg:#fafbfc;--card:#fff;--accent:#2e7d5b;--line:#e3e8ee}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--navy)}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+header.top{background:var(--navy);color:#fff}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+header.top a{color:#fff;text-decoration:none;font-weight:600}
+nav a{margin-left:18px;font-weight:400!important;opacity:.9}
+.hero{padding:56px 0 32px}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px;color:var(--navy)}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:640px}
+.btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;padding:14px 26px;border-radius:8px;font-weight:700;font-size:17px}
+.btn:hover{filter:brightness(1.08)}
+.price{margin-left:14px;color:var(--muted)}
+.price s{opacity:.7}
+.hero img{width:100%;border-radius:12px;margin-top:32px;border:1px solid var(--line)}
+section{padding:28px 0}
+h2{color:var(--navy);font-size:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;padding:10px 0 10px 46px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:0;top:8px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;text-align:center;line-height:32px;font-weight:700}
+details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin-bottom:10px}
+summary{font-weight:600;cursor:pointer}
+.note{font-size:14px;color:var(--muted);border-left:3px solid var(--line);padding-left:12px}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px;margin:32px 0}
+article h1{color:var(--navy);line-height:1.2}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+td,th{border:1px solid var(--line);padding:8px;text-align:left}
+th{background:#eef2f7}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0;font-size:14px;color:var(--muted)}
+footer a{margin-right:16px}
