@@ -5,4 +5,4 @@ Statische Website (GitHub Pages) für die Vorlagen der Haberkorn GbR. Ohne Cooki
 - `index.html` – Produktseite Finanz-Cockpit 2027
 - `ratgeber/` – SEO-Artikel
 - `impressum.html`, `datenschutz.html` – Pflichtangaben
-- Kauf-Link: Platzhalter `GUMROAD_LINK` wird nach dem Gumroad-Upload ersetzt.
+- Kauf-Link: https://barker1985.gumroad.com/l/finanz-cockpit-2027
