@@ -14,7 +14,7 @@ nav a{margin-left:18px;font-weight:400!important;opacity:.9}
 .btn:hover{filter:brightness(1.08)}
 .price{margin-left:14px;color:var(--muted)}
 .price s{opacity:.7}
-.hero img{width:100%;border-radius:12px;margin-top:32px;border:1px solid var(--line)}
+.hero img{width:100%;height:auto;border-radius:12px;margin-top:32px;border:1px solid var(--line)}
 section{padding:28px 0}
 h2{color:var(--navy);font-size:26px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
